@@ -1,0 +1,10 @@
+{
+  "name": "request-retrospective",
+  "description": "自动记录 Claude Code 请求生命周期，并生成安全、可读的中文完整复盘与极简复盘。",
+  "version": "0.2.0",
+  "author": {
+    "name": "Baozbao",
+    "url": "https://github.com/baozbao"
+  },
+  "keywords": ["hooks", "logging", "retrospective", "observability", "audit", "中文复盘"]
+}

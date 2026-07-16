@@ -1,0 +1,31 @@
+# Runtime logs and state
+**/events.jsonl
+**/state.json
+**/retrospective.md
+**/.recorder.lock
+/request-retrospective/
+
+# Temporary and test output
+.tmp/
+tmp/
+test-output/
+coverage/
+*.tmp
+*.log
+
+# Backup files
+*.bak
+*.backup-*
+*.mjs.backup-*
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
